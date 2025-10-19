@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "titulo": "Lasaña",
+        "imagen": "assets/images/lasana.jpg",
+        "descripcion": "Lasaña casera con salsa boloñesa."
+    },
+    {
+        "id": 2,
+        "titulo": "Pizza",
+        "imagen": "assets/images/pizza.jpg",
+        "descripcion": "Pizza al horno con masa crujiente."
+    },
+    {
+        "id": 3,
+        "titulo": "Tiramisú",
+        "imagen": "assets/images/tiramisu.jpg",
+        "descripcion": "Postre clásico italiano."
+    }
+]

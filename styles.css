@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+/* Algunos ajustes menores sobre bootstrap */
+header { background: #222; color: #fff; }
+footer { background: transparent; }
+main { padding: 1rem; }
+img { max-width: 100%; height: auto; }
+.w-50 { max-width: 500px; }

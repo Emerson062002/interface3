@@ -1,0 +1,19 @@
+/
+├── index.php
+├── login.php
+├── register.php
+├── platos.php
+├── detalle_plato.php
+├── styles.css
+├── db.php
+├── assets/
+│   ├── images/
+│   │   ├── lasana.jpg
+│   │   ├── pizza.jpg
+│   │   ├── tiramisu.jpg
+│   ├── videos/
+│   │   ├── pasta_making.mp4
+│   │   ├── pizza_oven.mp4
+└── includes/
+    ├── header.php
+    └── footer.php
